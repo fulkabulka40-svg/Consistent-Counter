@@ -1,1 +1,14 @@
 
+{
+    "geode": "v6.0.0",
+    "gd": {
+        "win": "2.2091",
+        "android": "2.2091"
+    },
+    "id": "consistent.counter",
+    "name": "Consistent Counter",
+    "version": "v1.0.0",
+    "developer": "L1mon",
+    "description": "Track your consistency on any level."
+}
+
